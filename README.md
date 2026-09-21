@@ -1,77 +1,74 @@
 # Hi, I'm Guillermo 👋
 
-📍 **Santiago, Chile** | 🤖 **AI & Data Engineer** | ☁️ **Cloud Data Engineer**
+📍 **Santiago, Chile** &nbsp;·&nbsp; 🤖 **AI / ML Engineer** &nbsp;·&nbsp; ☁️ **Data Engineer**
 
-**Languages & Data Manipulation** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) 
+> *Production-grade data pipelines and AI systems — shipped with the tests, docs, and governance to back them. Ex marine biologist and science teacher; now I engineer the boring parts so the smart parts can run reliably.*
 
-**Machine Learning & AI** ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+🔭 **Currently:** Data Engineer at **Tsoft**, building an observability platform — event pipelines from Datadog / Oracle EM / Nagios / Zabbix normalized into PostgreSQL, serving a large retail client.
 
-**Backend & Frameworks** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+<!--
+  Badges kept intentionally lean. Add one only if it maps to a real project or your day job.
+  Groups: Core → ML/AI → Backend → Cloud/Infra → Data.
+-->
+**Core** &nbsp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-**Cloud & Infrastructure** ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**ML & AI** &nbsp;![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square&logo=&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 
-**Databases & Analytics** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=google-cloud&logoColor=white) ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+**Backend** &nbsp;![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-> *Engineering scalable Data Architectures & Production-Grade AI Systems. Focused on Cloud Efficiency (FinOps), Governance, and Automating the Boring Stuff.*
+**Cloud & Infra** &nbsp;![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
 
----
-
-## 📂 Current Projects
-
-🏦 [CL-RiskEngine](https://github.com/canischilensis/cl-riskengine) | Financial & High-Performance Computing <br> *Engineered a distributed Monte Carlo risk engine utilizing Hexagonal Architecture, Ray, and a Medallion Lakehouse for high-performance financial modeling.*<br>
-🚢 [NavOptima](https://github.com/canischilensis/navoptima) | MLOps for Maritime Industry <br> *Deployed an end-to-end MLOps solution for maritime route optimization, integrating real-time predictive modeling with Apache Airflow and MLflow orchestration.*<br>
-🚲 [Modern Data Platform](https://github.com/canischilensis/Bikes-SQL-Python) | Data Engineering & IaC <br> *Architected a scalable GCP data platform using Terraform for IaC, optimizing SQL modeling to reduce query latency by 54%.*<br>
-✍️ [SmartDigit](https://github.com/canischilensis/smartdigit) | Computer Vision & End-to-End MLOps <br> *Developed a containerized real-time CNN inference engine via a Django REST API, implementing strict environment parity and artifact serialization strategies for production.*<br>
-🐾 [Animal Chatbot](https://github.com/canischilensis/animal-chatbot) | LangChain & LLM <br> 
-*Educational AI chatbot teaching Chilean biodiversity. Built with LangChain, FastAPI, React, and local LLMs via Ollama, deployed using Docker microservices.*<br>
+**Data** &nbsp;![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=google-cloud&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white) ![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ---
 
-## 🧪 Data Analysis & Experiments
+## 🚀 Featured Projects
 
-⚖️ [Credit-Model-Benchmark](https://github.com/canischilensis/data-science/blob/main/machine-learning/Analisis-comparativo/Analisis-comparativo-modelo-clasificacion.ipynb) | Supervised Learning Optimization <br>
-*Implemented a comparative pipeline tuning hyperparameters via GridSearchCV for SVM (RBF kernel), KNN, and LogReg, standardizing performance metrics.* <br>
-**Stack:** `Scikit-learn` `Hyperparameter Tuning` `SVM (RBF)` `GridSearchCV` `Model Evaluation`<br>
+<!-- Keep this to ~6. Every extra project dilutes the strong ones. -->
 
-📉 [Regression-Model-Benchmark](https://github.com/canischilensis/data-science/blob/main/machine-learning/Analisis-comparativo/Analisis-comparativo-modelo-regresion.ipynb) | ML Engineering Pipelines <br>
-*Architected a modular training pipeline using Scikit-learn wrappers to automate hyperparameter tuning (RandomizedSearchCV) across SVR and Tree-based models.* <br>
-**Stack:** `ML Pipelines` `Hyperparameter Tuning` `RobustScaler` `SVR` `RandomizedSearchCV`<br>
+🎓 **[SNED Explainable ML](#)** &nbsp;|&nbsp; Interpretable ML for Public Education *(thesis)*
+> ML + **SHAP** model that predicts and *explains* Chile's SNED school-performance index — turning a black-box score into interpretable drivers for education stakeholders.
+> <!-- Add the repo link when public. If it stays private, keep this entry and describe it without a link, or publish a sanitized version. -->
 
-💳 [Credit-Risk-Scoring](https://github.com/canischilensis/data-science/blob/main/machine-learning/aprendizaje-supervisado/Regresi%C3%B3n/Regresion-logistica/Analisis-Prediccion-riesgo-crediticio/analisis-predicci%C3%B3n-aprobacion-credito.ipynb) | Financial Modeling <br> 
-*Engineered a statistical approval model utilizing SMOTE for class imbalance and PCA for dimensionality reduction, validated via rigorous hypothesis testing.* <br>
-**Stack:** `Logistic Regression` `Hypothesis Testing` `SMOTE` `PCA` `Statsmodels` `Inference`
+🏦 **[CL-RiskEngine](https://github.com/canischilensis/cl-riskengine)** &nbsp;|&nbsp; Financial & High-Performance Computing
+> Distributed **Monte Carlo** risk engine (GBM & t-Student) over a **Medallion lakehouse**. Parallelized with **Ray**, containerized with Docker, and built on a tested clean-architecture core.
 
-🫁 [PM10-Mortality-Analytics](https://github.com/canischilensis/data-science/blob/main/machine-learning/aprendizaje-supervisado/Regresi%C3%B3n/Regresion-logistica/An%C3%A1lisis-de-Material-Particulado-y-Cancer-Pulmonar.ipynb) | Public Health Data Science <br>
-*Processed and correlated geospatial telemetry data with biological mortality rates to visualize linear trends in environmental health risks.* <br>
-**Stack:** `Linear Regression` `ETL Pipeline` `Correlation Analysis` `Data Normalization` `Geospatial Aggregation`
+🚢 **[NavOptima](https://github.com/canischilensis/navoptima)** &nbsp;|&nbsp; MLOps for the Maritime Industry
+> End-to-end MLOps for maritime route optimization, orchestrated with **Apache Airflow** and tracked with **MLflow**.
 
-🌊 [ENSO-Climate-Forecasting](https://github.com/canischilensis/data-science/blob/main/machine-learning/aprendizaje-supervisado/Regresi%C3%B3n/Regresion-logistica/Analisis-Predicci%C3%B3n-Climatologico-ENSO%20-%20copia.ipynb) | Climate Predictive Modeling <br>
-*Developed a predictive system for ENSO cycles by processing temporal oceanographic data and extracting seasonal trend components.* <br>
-**Stack:** `Time Series Analysis` `Forecasting` `Data Wrangling` `Seasonality Extraction` `Statistical Modeling`
+🐾 **[Animal Chatbot](https://github.com/canischilensis/animal-chatbot)** &nbsp;|&nbsp; LLM + RAG
+> Educational chatbot on Chilean biodiversity — **LangChain**, **FastAPI**, React, and local LLMs via **Ollama**, deployed as Docker microservices. *(Marine biologist roots, still showing.)*
 
-🍷 [Red-Wine-Analysis](https://github.com/canischilensis/data-science/blob/main/machine-learning/aprendizaje-supervisado/Regresi%C3%B3n/Regresion-lineal/vino-tinto/analisisvinotinto.ipynb)| Statistical Inference <br>
-*Validated physicochemical differences between wine strains using hypothesis testing and modeled quality drivers via multiple regression analysis.*<br>
-**Stack:** `Hypothesis Testing` `OLS Regression` `Statsmodels` `SciPy` `Inference`
+🚲 **[Modern Data Platform](https://github.com/canischilensis/Bikes-SQL-Python)** &nbsp;|&nbsp; Data Engineering & IaC
+> Scalable GCP data platform with **Terraform** IaC and SQL modeling tuned for lower query latency.
+> <!-- You had "54% latency reduction" here. Keep the exact number ONLY if the benchmark is in the repo; otherwise leave it as "lower query latency". -->
 
-🥂 [White-Wine-Quality](https://github.com/canischilensis/data-science/blob/main/machine-learning/aprendizaje-supervisado/Regresi%C3%B3n/Regresion-lineal/vino-blanco/analisis-vinoblanco.ipynb) | Advanced Statistical Modeling <br>
-*Engineered a robust quality predictor using PCA for dimensionality reduction and GLM (Gamma) for non-normal distributions, validated via Mann-Whitney U tests.* <br>
-**Stack:** `PCA` `GLM` `Mann-Whitney U` `Statsmodels` `Scikit-learn`
-
-🏎️ [MPG-Predictive-Modelling](https://github.com/canischilensis/data-science/blob/main/machine-learning/aprendizaje-supervisado/Regresi%C3%B3n/Regresion-lineal-multiple/Regresi%C3%B3n_Lineal_M%C3%BAltiple.ipynb) | Econometrics & Regression <br>
-*Built a robust econometric model to predict vehicle MPG, utilizing OLS for parameter estimation and rigorous goodness-of-fit validation.* <br>
-**Stack:** `Multivariate Regression` `Statsmodels` `OLS` `Hypothesis Testing` `Data Visualization`
-
-🐧 [Penguin-PCA-Analysis](https://github.com/canischilensis/data-science/blob/main/machine-learning/Tecnicas-Reduccion-de-Dimensionalidad/PCA/PCA-Penguins-Palmer/PCA_aplicado_pinguinos.ipynb) | Multivariate Analysis <br>
-*Applied PCA for dimensionality reduction on the Palmer Penguins dataset, identifying key variance drivers through loading analysis and scree plots.* <br>
-**Stack:** `PCA` `Dimensionality Reduction` `Feature Extraction` `Scikit-learn` `Seaborn`
-
-🧠 [Student-Stress-Clustering](https://github.com/canischilensis/data-science/blob/main/machine-learning/APRENDIZAJE-NO-SUPERVISADO/Modelos-de-Clustering/K-Means/Ejercicio_K_Means.ipynb) | Pattern Recognition <br>
-*Segmented high-dimensional student data into behavioral clusters using K-Means and PCA to analyze stress factor variability.* <br>
-**Stack:** `Clustering` `K-Means` `PCA` `Dimensionality Reduction` `Scikit-learn` `Statsmodels`<br>
+✍️ **[SmartDigit](https://github.com/canischilensis/smartdigit)** &nbsp;|&nbsp; Computer Vision & MLOps
+> Real-time **CNN** inference served through a Django REST API, containerized for strict dev/prod parity.
 
 ---
 
-## Connect
+## 🧪 Data Science Experiments
+
+<details>
+<summary>A collection of notebooks & statistical analyses — click to expand</summary>
+
+<br>
+
+All in **[canischilensis/data-science](https://github.com/canischilensis/data-science)**. Highlights:
+
+- **Credit-Risk Scoring** — logistic regression with SMOTE (class imbalance) + PCA, validated via hypothesis testing.
+- **Model Benchmarks** — classification & regression pipelines with GridSearch / RandomizedSearch hyperparameter tuning.
+- **PM10 & Lung-Cancer Mortality** — geospatial correlation of air quality with public-health outcomes.
+- **ENSO Climate Forecasting** — time-series decomposition and seasonal forecasting on oceanographic data.
+
+*...plus PCA (Palmer Penguins), K-Means clustering, and OLS/GLM regression studies.*
+
+</details>
+
+---
+
+## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/-Guillermo_Vidal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gvidalastudillo/)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/canischilensis)
@@ -80,12 +77,13 @@
 ---
 
 <details>
-<summary>⚡ Random Facts (The Human Side)</summary>
+<summary>⚡ The human side</summary>
+
 <br>
 
-- 🎓 **Origin Story:** Graduated as a Marine Biologist before becoming a Tech Lead.
-- 🏫 **Teacher at Heart:** Former Science Educator turned Engineer (I love documentation).
+- 🎓 **Origin story:** Marine biologist and science teacher before I became an engineer.
+- 🏫 **Teacher at heart:** Years leading a 15-teacher program taught me why documentation and tests matter.
 - 🐶 **Chief Morale Officers:** Dog dad to **Bombal** 🤎 and **Negro** 🖤.
-- 📊 **Mantra:** Obsessed with "Clean Code" and measurable ROI.
+- 📊 **Mantra:** Clean code and measurable impact.
 
 </details>
